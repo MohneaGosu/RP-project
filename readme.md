@@ -311,3 +311,9 @@ one-time data export (`scripts/run_paper_phase3.R`) and validation.
 | rdata | Read R .rds files (TRANSFAC PWMs) |
 | MOODS-python | Exact motif p-value matching (Linux only) |
 
+
+## Research Project
+
+This project is part of the Research Project (CSE3000) 2025/2026 course at TUDelft. The other projects can be found here: https://github.com/TU-Delft-CSE/Research-Project 
+
+
