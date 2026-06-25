@@ -1,0 +1,14 @@
+# large data files untracked:
+/data/
+/output/
+
+# IDE
+.claude/
+.idea/
+.vscode/
+
+# Container stuff
+*.sif
+*.egg-info
+
+__pycache__/
